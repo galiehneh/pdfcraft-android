@@ -1,5 +1,7 @@
 # PdfCraft Android
 
+**[⬇️ Download APK Android](https://github.com/galiehneh/pdfcraft-android/releases/latest)** (buka **Assets**, pilih file aplikasinya)
+
 > **The PDF Workbench for Android** — Clean-room PDF tool suite powered by Rust & WebAssembly.
 
 Porting & Packaging dari [storytold/pdfcraft](https://github.com/storytold/pdfcraft) untuk perangkat Android. Berjalan 100% offline di sisi klien tanpa ketergantungan server eksternal, telemetry, atau akun.
